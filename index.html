@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arsala Khan · Software Engineering</title>
+  <meta name="description" content="Arsala Khan, Software Engineering student at the University of Guelph. Mobile, web and cloud. Looking for a Summer 2027 co-op.">
+  <meta property="og:title" content="Arsala Khan · Software Engineering">
+  <meta property="og:description" content="Software Engineering student at the University of Guelph. I build software end to end, from the mobile app to the cloud service behind it.">
+  <meta property="og:image" content="https://arsala5.github.io/assets/img/verification-pair.jpg">
+  <meta property="og:url" content="https://arsala5.github.io/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://arsala5.github.io/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c1016'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%237ee0b0'%3EAK%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Back to top">AK</a>
+    <nav aria-label="Sections">
+      <a href="#featured">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-text">
+        <p class="eyebrow">Software Engineering · University of Guelph</p>
+        <h1>Arsala Khan</h1>
+        <p class="lede">I build software end to end, from the mobile app in your hand to the cloud service behind it, and I like finding out <em>why</em> things break.</p>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Open to Summer 2027 co-op roles</p>
+        <ul class="links">
+          <li><a href="https://github.com/Arsala5" target="_blank" rel="noopener">GitHub ↗</a></li>
+          <li><a href="https://www.linkedin.com/in/arsala-khan-/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+          <li><a href="mailto:arsala@uoguelph.ca">arsala@uoguelph.ca</a></li>
+          <li><a class="btn" href="assets/arsala-khan-resume.pdf" target="_blank" rel="noopener">Resume ↗</a></li>
+        </ul>
+      </div>
+      <div class="portrait">
+        <img src="assets/img/arsala.jpg" alt="Portrait of Arsala Khan" width="640" height="800">
+      </div>
+    </section>
+
+    <!-- Featured: Poket -->
+    <section class="featured" id="featured" aria-labelledby="featured-title">
+      <p class="section-label"><span>Featured work</span></p>
+      <article class="card feature">
+        <div class="gallery" data-gallery>
+          <div class="stage">
+            <figure class="slide is-active">
+              <img src="assets/img/verification-pair.jpg" alt="Two phone screenshots: a photo of a house marked Image Verification Passed at 100% confidence, and a photo of a lamp marked Failed." width="1320" height="792">
+              <figcaption>The result on the phone: Passed or Failed, with a confidence score and a reason.</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/img/global-dashboard.jpg" alt="Global Impact Dashboard in the web portal, combining survey results from several projects." width="1800" height="1017" loading="lazy">
+              <figcaption>The Global Impact Dashboard, where I led survey sync across projects.</figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="assets/img/anchor-settings.jpg" alt="Project settings page in the web portal after the redesign." width="1800" height="383" loading="lazy">
+              <figcaption>A settings page I redesigned in the Angular portal.</figcaption>
+            </figure>
+            <button class="nav prev" type="button" aria-label="Previous image">‹</button>
+            <button class="nav next" type="button" aria-label="Next image">›</button>
+            <span class="counter" aria-live="polite">1 / 3</span>
+          </div>
+          <div class="thumbs" role="tablist" aria-label="Choose image">
+            <button type="button" class="is-active" aria-label="Show image 1"><img src="assets/img/verification-pair.jpg" alt=""></button>
+            <button type="button" aria-label="Show image 2"><img src="assets/img/global-dashboard.jpg" alt=""></button>
+            <button type="button" aria-label="Show image 3"><img src="assets/img/anchor-settings.jpg" alt=""></button>
+          </div>
+        </div>
+
+        <div class="feature-text">
+          <p class="kicker">Poket · Software Engineering Intern · Fall 2026</p>
+          <h2 id="featured-title">AI image verification, from sketch to production</h2>
+          <p>Field teams photograph their work as proof it happened. I led a feature that checks each photo automatically: the mobile app uploads it, a backend worker asks an AI model whether the photo shows what was expected, and a <strong>Passed</strong> or <strong>Failed</strong> badge appears on the phone and in the web portal.</p>
+          <p>I took it from the first mockups to production on Android and iOS, across three codebases.</p>
+
+          <dl class="stats">
+            <div><dt>545</dt><dd>automated tests</dd></div>
+            <div><dt>41</dt><dd>pull requests</dd></div>
+            <div><dt>8</dt><dd>repositories</dd></div>
+            <div><dt>16</dt><dd>weeks</dd></div>
+          </dl>
+
+          <h3>The hard parts</h3>
+          <ul class="ticks">
+            <li><strong>Uploads failing only on slow phones.</strong> I used timing logs and network throttling to find that a fixed timeout was killing large uploads, and replaced it with one that follows upload progress.</li>
+            <li><strong>A dashboard crash.</strong> I traced it with Sentry through the portal, API and DynamoDB to duplicate keys in a batch read, then shipped the fix with 78 new tests.</li>
+          </ul>
+
+          <ul class="tags" aria-label="Technologies">
+            <li>React Native</li><li>Angular</li><li>Python</li><li>AWS SQS</li><li>S3</li><li>DynamoDB</li><li>OpenAI API</li><li>Sentry</li><li>Playwright</li><li>GitHub Actions</li>
+          </ul>
+          <a class="more" href="https://arsala5.github.io/work-term-report/" target="_blank" rel="noopener">Read the full work term report ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" aria-labelledby="projects-title">
+      <p class="section-label"><span id="projects-title">Projects</span></p>
+
+      <article class="card project">
+        <div class="visual">
+          <div class="snake-wrap">
+            <canvas id="snake" width="320" height="320" aria-label="A small snake game playing itself"></canvas>
+            <p class="visual-note">A browser version of the game environment, playing on its own. The trained agent runs in Python.</p>
+          </div>
+        </div>
+        <div class="project-text">
+          <p class="kicker">Project 01 · 2025</p>
+          <h2>Snake Game AI</h2>
+          <p>A reinforcement learning agent that teaches itself to play Snake. It starts out moving at random and, through thousands of games, learns which moves keep it alive and lead to food.</p>
+          <p>I built the game environment in Pygame and the agent as a Deep Q-Network in PyTorch, with experience replay so it learns from past games instead of only the latest move. A live plot tracks the score as it trains.</p>
+          <ul class="tags"><li>Python</li><li>PyTorch</li><li>Deep Q-Learning</li><li>Pygame</li><li>Matplotlib</li></ul>
+          <a class="more" href="https://github.com/Arsala5/Ai-playing-snake-game-for-me" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
+      </article>
+
+      <article class="card project flip">
+        <div class="visual">
+          <div class="terminal" role="img" aria-label="Terminal showing the API starting in Docker and answering a health check">
+            <div class="term-bar"><i></i><i></i><i></i><span>ai-systems-copilot</span></div>
+<pre><span class="c">$</span> docker compose up -d
+<span class="g">✔</span> Container copilot-api  <span class="g">Started</span>
+
+<span class="c">$</span> curl localhost:8000/health
+{ <span class="k">"status"</span>: <span class="s">"ok"</span> }
+
+<span class="c">$</span> tree app
+app
+├── <span class="b">api</span>
+│   ├── main.py
+│   └── <span class="b">routes</span>
+│       └── chat.py
+└── <span class="b">core</span>
+    └── config.py</pre>
+          </div>
+        </div>
+        <div class="project-text">
+          <p class="kicker">Project 02 · 2025 – now</p>
+          <h2>AI Systems Copilot</h2>
+          <p>A backend foundation for tools built on large language models. The goal is one clean API that can sit in front of different models, hosted or local, without rewriting the app around each one.</p>
+          <p>It is a modular FastAPI service with typed settings from environment files, health and config endpoints, and a chat route for the model layer, all packaged with Docker Compose so it runs the same everywhere.</p>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>Pydantic</li><li>Docker</li><li>REST APIs</li></ul>
+          <a class="more" href="https://github.com/Arsala5/ai-systems-copilot" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" aria-labelledby="experience-title">
+      <p class="section-label"><span id="experience-title">Experience</span></p>
+      <ol class="timeline">
+        <li>
+          <div class="when">Sep 2026 – Present</div>
+          <div class="what">
+            <h3>AI-Native Software Engineering Intern <span>· Poket</span></h3>
+            <p>Co-op in Fall 2026, continuing part-time through April 2027. Mobile, web and backend work on a platform that helps organizations collect and report field data. <a href="https://arsala5.github.io/work-term-report/" target="_blank" rel="noopener">Work term report ↗</a></p>
+          </div>
+        </li>
+        <li>
+          <div class="when">May – Aug 2026</div>
+          <div class="what">
+            <h3>Software &amp; Web Development Intern <span>· International Tobacco Redrying Company</span></h3>
+            <p>Maintained the company website, supported internal dashboards, organized operational data and digitized paper records. <a href="https://arsala5.github.io/coop-work-term-report/" target="_blank" rel="noopener">Work term report ↗</a></p>
+          </div>
+        </li>
+        <li>
+          <div class="when">May – Aug 2025</div>
+          <div class="what">
+            <h3>Software Engineering Intern, Data &amp; Automation <span>· International Tobacco Redrying Company</span></h3>
+            <p>First internship: Python data cleanup, SQLite databases and a Streamlit monitoring dashboard.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="skills">
+        <div><h3>Languages</h3><p>Python, TypeScript, JavaScript, Java, C, C++, SQL</p></div>
+        <div><h3>Frameworks</h3><p>React Native, Angular, FastAPI, PyTorch, Streamlit</p></div>
+        <div><h3>Cloud &amp; data</h3><p>AWS (S3, SQS, DynamoDB), PostgreSQL, MongoDB, Docker</p></div>
+        <div><h3>Testing &amp; tools</h3><p>Playwright, Sentry, GitHub Actions, Charles Proxy, Git</p></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Looking for a Summer 2027 co-op.</h2>
+      <p>If your team needs someone who will follow a bug all the way down, I'd love to talk.</p>
+      <a class="btn big" href="mailto:arsala@uoguelph.ca">Email me</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Arsala Khan</span>
+    <span><a href="https://github.com/Arsala5" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.linkedin.com/in/arsala-khan-/" target="_blank" rel="noopener">LinkedIn</a> · <a href="assets/arsala-khan-resume.pdf" target="_blank" rel="noopener">Resume</a></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
