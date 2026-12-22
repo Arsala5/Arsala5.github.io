@@ -132,30 +132,28 @@
 
       <article class="card project flip">
         <div class="visual">
-          <div class="terminal" role="img" aria-label="Terminal showing the API starting in Docker and answering a health check">
+          <div class="terminal" role="img" aria-label="Terminal showing a chat request answered by a local model, then a 502 error when the model server is stopped, then the test suite passing">
             <div class="term-bar"><i></i><i></i><i></i><span>ai-systems-copilot</span></div>
-<pre><span class="c">$</span> docker compose up -d
-<span class="g">✔</span> Container copilot-api  <span class="g">Started</span>
+<pre><span class="c">$</span> curl -X POST :8000/chat -d '{"message":"hi"}'
+{ <span class="k">"reply"</span>: <span class="s">"Hi! How can I help?"</span>,
+  <span class="k">"provider"</span>: <span class="s">"local"</span>,
+  <span class="k">"model"</span>: <span class="s">"llama3.2"</span>,
+  <span class="k">"latency_ms"</span>: 412 }
 
-<span class="c">$</span> curl localhost:8000/health
-{ <span class="k">"status"</span>: <span class="s">"ok"</span> }
+<span class="c">#</span> model server stopped
+<span class="c">$</span> curl -X POST :8000/chat -d '{"message":"hi"}'
+<span class="k">HTTP 502</span> { <span class="k">"detail"</span>: <span class="s">"Could not reach local"</span> }
 
-<span class="c">$</span> tree app
-app
-├── <span class="b">api</span>
-│   ├── main.py
-│   └── <span class="b">routes</span>
-│       └── chat.py
-└── <span class="b">core</span>
-    └── config.py</pre>
+<span class="c">$</span> pytest --cov=app
+<span class="g">36 passed</span>   coverage <span class="g">98%</span></pre>
           </div>
         </div>
         <div class="project-text">
-          <p class="kicker">Project 02 · 2025 – now</p>
+          <p class="kicker">Project 02 · 2025 – 2026</p>
           <h2>AI Systems Copilot</h2>
-          <p>A backend foundation for tools built on large language models. The goal is one clean API that can sit in front of different models, hosted or local, without rewriting the app around each one.</p>
-          <p>It is a modular FastAPI service with typed settings from environment files, health and config endpoints, and a chat route for the model layer, all packaged with Docker Compose so it runs the same everywhere.</p>
-          <ul class="tags"><li>Python</li><li>FastAPI</li><li>Pydantic</li><li>Docker</li><li>REST APIs</li></ul>
+          <p>One chat API that can sit in front of different language models: OpenAI's hosted models, a free model running locally through Ollama, or an offline mock for development. Switching is a config change, not a code change, because both real services speak the same format and share one client.</p>
+          <p>Most of the work went into what makes model calls unreliable: retries with exponential backoff on rate limits and server errors, timeouts, input limits checked before any model call, and clear 502, 503 and 504 errors. 36 tests run against a fake network, so they need no key, and GitHub Actions runs them plus a Docker smoke test on every push.</p>
+          <ul class="tags"><li>Python</li><li>FastAPI</li><li>OpenAI API</li><li>Ollama</li><li>httpx</li><li>pytest</li><li>Docker</li><li>GitHub Actions</li></ul>
           <a class="more" href="https://github.com/Arsala5/ai-systems-copilot" target="_blank" rel="noopener">View on GitHub ↗</a>
         </div>
       </article>
