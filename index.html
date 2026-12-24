@@ -60,16 +60,16 @@
         <div class="gallery" data-gallery>
           <div class="stage">
             <figure class="slide is-active">
-              <img src="assets/img/verification-pair.jpg" alt="Two phone screenshots: a photo of a house marked Image Verification Passed at 100% confidence, and a photo of a lamp marked Failed." width="1320" height="792">
-              <figcaption>The result on the phone: Passed or Failed, with a confidence score and a reason.</figcaption>
+              <img src="assets/img/verification-pair.jpg" alt="Two web portal screenshots: a photo of a house marked Image Verification Passed at 100% confidence, and a photo of a lamp marked Failed." width="1320" height="792">
+              <figcaption>The result in the web portal: Passed or Failed, with a confidence score and a reason.</figcaption>
             </figure>
             <figure class="slide">
-              <img src="assets/img/global-dashboard.jpg" alt="Global Impact Dashboard in the web portal, combining survey results from several projects." width="1800" height="1017" loading="lazy">
-              <figcaption>The Global Impact Dashboard, where I led survey sync across projects.</figcaption>
+              <img src="assets/img/verification-flow.png" alt="Diagram of the six steps: the phone app uploads a photo, S3 stores it, SQS queues a check, a Python Lambda worker picks it up, OpenAI checks the photo, and the app and web portal show Passed or Failed." width="1600" height="1000" loading="lazy">
+              <figcaption>How it works: each photo is checked in the background, so nobody has to wait.</figcaption>
             </figure>
             <figure class="slide">
-              <img src="assets/img/anchor-settings.jpg" alt="Project settings page in the web portal after the redesign." width="1800" height="383" loading="lazy">
-              <figcaption>A settings page I redesigned in the Angular portal.</figcaption>
+              <img src="assets/img/impact-dashboard.jpg" alt="Global Impact Dashboard in the web portal, combining survey results from several projects." width="1160" height="858" loading="lazy">
+              <figcaption>The Global Impact Dashboard, where I led survey sync across projects. Shown with test data.</figcaption>
             </figure>
             <button class="nav prev" type="button" aria-label="Previous image">‹</button>
             <button class="nav next" type="button" aria-label="Next image">›</button>
@@ -77,8 +77,8 @@
           </div>
           <div class="thumbs" role="tablist" aria-label="Choose image">
             <button type="button" class="is-active" aria-label="Show image 1"><img src="assets/img/verification-pair.jpg" alt=""></button>
-            <button type="button" aria-label="Show image 2"><img src="assets/img/global-dashboard.jpg" alt=""></button>
-            <button type="button" aria-label="Show image 3"><img src="assets/img/anchor-settings.jpg" alt=""></button>
+            <button type="button" aria-label="Show image 2"><img src="assets/img/verification-flow.png" alt=""></button>
+            <button type="button" aria-label="Show image 3"><img src="assets/img/impact-dashboard.jpg" alt=""></button>
           </div>
         </div>
 
